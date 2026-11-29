@@ -27,7 +27,7 @@ do
             }
         } while (invalid);
     }
-    Console.WriteLine("What metric do you want to convert to? (donuts / pizzas / burgers)");
+    Console.WriteLine("What metric do you want to convert to? (doughnuts / pizzas / burgers)");
 
     string metric = Console.ReadLine().ToLower();
 
@@ -35,7 +35,7 @@ do
 
     double newLength = -1.0;
 
-    if (metric == "donuts" || metric == "donut")
+    if (metric == "doughnuts" || metric == "doughnut" || metric == "donut" || metric == "donuts")
     {
         newLength = distanceCM / 9.5;
     }
@@ -50,7 +50,7 @@ do
 
     if (newLength == -1)
     {
-        Console.WriteLine($"Your input was invalid please input 'donuts', 'pizzas' or 'burgers' not '{metric}'");
+        Console.WriteLine($"Your input was invalid please input 'doughnuts', 'pizzas' or 'burgers' not '{metric}'");
     }
     else
     {
